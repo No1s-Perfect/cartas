@@ -22,7 +22,7 @@ te amo mucho! ya quiero verte denuevo besitos ricos`,
   },
   {
     fecha: "2026-11-28",
-    titulo: "Día 2 · Bienvenida a Suecia",
+    titulo: "Día 2 · Felicidad !",
     texto: `Hola mi amorcita beia, lo pase esplendido este dia con tus amigos, gracias por llevarme, por reirte conmigo, por tomar conmigo, por bailar conmigo, por querer todo conmigo, este dia se me iluminaron los ojitos al verte tan feliz a mi lado! besos enormes de tu gordito <3`,
     foto: "fotos/dia2.jpg",
   },
