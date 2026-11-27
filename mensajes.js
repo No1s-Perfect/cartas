@@ -2,6 +2,7 @@
 // - fecha: día (hora de Suecia) en que se desbloquea la carta (AAAA-MM-DD)
 // - titulo: lo que se ve en el sobre
 // - texto: el mensaje (usa una línea en blanco para separar párrafos)
+// - foto (opcional): ruta a una imagen en la carpeta fotos/, se muestra arriba del texto
 window.CONFIG = {
   firma: "Tu Gordito, David",
   zonaHoraria: "Europe/Stockholm",
@@ -22,11 +23,8 @@ te amo mucho! ya quiero verte denuevo besitos ricos`,
   {
     fecha: "2026-11-28",
     titulo: "Día 2 · Bienvenida a Suecia",
-    texto: `Karla, ya llegaste a Suecia y yo ya te extraño.
-
-Quiero que cada día de este viaje sepas que aquí hay alguien pensando en ti, sonriendo cuando te imagina caminando por calles nuevas con frío en la nariz.
-
-Disfruta todo, mi amor. Cada mañana habrá una carta nueva esperándote.`,
+    texto: `Hola mi amorcita beia, lo pase esplendido este dia con tus amigos, gracias por llevarme, por reirte conmigo, por tomar conmigo, por bailar conmigo, por querer todo conmigo, este dia se me iluminaron los ojitos al verte tan feliz a mi lado! besos enormes de tu gordito <3`,
+    foto: "fotos/dia2.jpg",
   },
   {
     fecha: "2026-11-29",

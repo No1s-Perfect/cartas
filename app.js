@@ -74,6 +74,13 @@
     $("letter-title").textContent = c.titulo;
     const body = $("letter-body");
     body.innerHTML = "";
+    if (c.foto) {
+      const img = document.createElement("img");
+      img.className = "letter-photo";
+      img.src = c.foto;
+      img.alt = "";
+      body.appendChild(img);
+    }
     c.texto.trim().split(/\n\s*\n/).forEach((p) => {
       const el = document.createElement("p");
       el.textContent = p.trim();

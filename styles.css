@@ -192,6 +192,16 @@ h1 {
   margin: 4px 0 14px;
 }
 .letter-body p { margin: 0 0 14px; line-height: 1.6; font-size: 1.05rem; }
+.letter-photo {
+  display: block;
+  width: 88%;
+  margin: 4px auto 22px;
+  padding: 8px 8px 28px;
+  background: #fff;
+  border-radius: 2px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+  transform: rotate(-2deg);
+}
 .letter-sign {
   font-family: "Dancing Script", cursive;
   font-size: 1.6rem;
