@@ -81,7 +81,7 @@
       img.alt = "";
       body.appendChild(img);
     }
-    c.texto.trim().split(/\n\s*\n/).forEach((p) => {
+    c.texto.trim().split(/\n\s*\n/).filter((p) => p.trim()).forEach((p) => {
       const el = document.createElement("p");
       el.textContent = p.trim();
       body.appendChild(el);
